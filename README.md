@@ -15,3 +15,9 @@ A command-line number guessing game with custom enhancements:
 - Lets players set their own custom number range (minimum 10)
 - Limits each round to 5 attempts and prevents out-of-range guesses
 - Tracks total wins across rounds with input-validated replay prompts
+
+### 3. Rock, Paper, Scissors (`rock_paper_scissors.py`)
+A command-line Rock, Paper, Scissors game with emoji visuals and match tracking:
+- Uses a dictionary to map single-letter inputs (`r`, `p`, `s`) to emoji icons
+- Tracks user and computer scores in a First-to-3 match format
+- Validates user choices and continue prompts cleanly without crashing
